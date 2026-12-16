@@ -22,6 +22,16 @@
 
 ---
 
+> [!IMPORTANT]
+> **Development takes place on Forgejo. GitHub is a read-only mirror.**
+>
+> The primary repository is hosted on [Forgejo](https://git.route4all.com/michaelklose/noc2go).
+>
+> All development, issues, and pull requests are managed on Forgejo.
+> Please submit contributions and bug reports there.
+>
+> GitHub is automatically synchronized from Forgejo and serves as an external disaster recovery mirror.
+
 ## ✨ Why NOC2GO?
 
 Need to **ping a service, dig a DNS record, or peek at system details**—but don’t want to juggle half‑a‑dozen tools that behave differently on every OS?  
